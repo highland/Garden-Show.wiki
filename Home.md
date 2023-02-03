@@ -1,4 +1,4 @@
-Welcome to the Garden-Show wiki!
+# Welcome to the Garden-Show wiki!
 
 Support garden shows by allowing easy recording of pre-entries, and class and section winners.
 Support calculations for trophies.
